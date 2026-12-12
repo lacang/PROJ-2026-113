@@ -1,3 +1,9 @@
+---
+permalink: vault/09-projects/c157-验证落地/readme
+title: README
+type: note
+---
+
 # C152 秒表对讲机 — 协作信箱
 
 这是 Hermes 和 Codex 之间的双向协作仓库。
