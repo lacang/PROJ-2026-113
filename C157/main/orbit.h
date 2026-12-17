@@ -7,7 +7,7 @@ namespace orbit {
 constexpr int side=480, capacity=8;
 enum Status {Run,Wait,Done,Fail,Paused,Stopped,Idle};
 enum Page {Home,Queue,Voice,Analysis,Control,Detail,Confirm,History};
-enum class Out {Ask, Speak, Silence, QuietAsk, Inspect, Hello, Applied};
+enum class Out {Ask, Speak, Silence, QuietAsk, Inspect, Hello, Applied, Control};
 using Output=void(*)(Out,int);
 int formatReply(char *dst,size_t capacity,Out topic,int value);
 struct Task {

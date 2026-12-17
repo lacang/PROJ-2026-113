@@ -170,6 +170,7 @@ struct Graphics {
 int formatReply(char* dst,size_t capacity,Out topic,int value){
     if(topic==Out::Hello)return std::snprintf(dst,capacity,"ORBIT C157 2 %d\n",value);
     if(topic==Out::Applied)return std::snprintf(dst,capacity,"ORBIT ACK %d\n",value);
+    if(topic==Out::Control){static int seq=0;int op=value/100,idx=value%100;return std::snprintf(dst,capacity,"C1 %d %d %d\n",++seq,op,idx);}
     return std::snprintf(dst,capacity,"ORBIT %d %d\n",int(topic),value);
 }
 bool App::init(P* pixels,P* paper,Output cb){
@@ -338,8 +339,8 @@ void App::touch(int x,int y){
                 j.completed=2;setStatus(Run,j.steps[1]);
             }else if(j.state==Run||j.state==Paused){
                 if(x>239)go(Confirm);
-                else if(j.state==Run)setStatus(Paused,"已暂停任务");
-                else setStatus(Run,"任务已继续");
+                else if(j.state==Run){setStatus(Paused,"已暂停任务");if(live&&!lost&&output)output(Out::Control,100+selected);}
+                else {setStatus(Run,"任务已继续");if(live&&!lost&&output)output(Out::Control,200+selected);}
             }else if(j.state==Fail||j.state==Stopped){
                 if(j.state==Stopped)j.completed=j.elapsed=0;
                 setStatus(Run,"已重新排队");
@@ -348,7 +349,7 @@ void App::touch(int x,int y){
     }else if(page==Confirm){
         if(y>=298&&y<372){
             go(Detail);
-            if(x>239&&(jobs[selected].state==Run||jobs[selected].state==Paused))setStatus(Stopped,"已取消任务");
+            if(x>239&&(jobs[selected].state==Run||jobs[selected].state==Paused)){setStatus(Stopped,"已取消任务");if(live&&!lost&&output)output(Out::Control,300+selected);}
         }
     }else if(page==Analysis){
         if(y>=66&&y<234){window=window==15?30:window==30?60:15;}

@@ -1,3 +1,9 @@
+---
+permalink: vault/09-projects/c157-验证落地/c157/readme
+title: README
+type: note
+---
+
 # Orbit Wi-Fi · CoreP4X 智能体工作台
 
 **目标板按 M5Stack CoreP4X C157、480 × 480 方屏、ESP32-P4 v3.x、16 MiB Flash 推定。无线功能还需 A172 Stamp-AddOn C6 For P4 和兼容的 ESP-Hosted 从机固件。** 当前未连接实板，不适用 C152、Stamp-P4X 单板或 Tab5。请先阅读 Orbit-WiFi-guide.pdf 的接线图。

@@ -1,5 +1,5 @@
 ---
-permalink: vault/09-projects/c152-秒表对讲机/研究-ptt-文字回复可行性
+permalink: vault/09-projects/c152-秒表对讲机/研究-ptt-文字回复可行性-1
 title: 研究_PTT文字回复可行性
 type: note
 ---

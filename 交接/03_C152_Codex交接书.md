@@ -1,5 +1,5 @@
 ---
-permalink: vault/08-system/工程交接/03-c152-codex-交接书
+permalink: vault/08-system/工程交接/03-c152-codex-交接书-1
 title: 03_C152_Codex交接书
 type: note
 ---

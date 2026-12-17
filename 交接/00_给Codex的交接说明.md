@@ -1,5 +1,5 @@
 ---
-permalink: vault/08-system/工程交接/00-给codex的交接说明
+permalink: vault/08-system/工程交接/00-给codex的交接说明-1
 title: 给 Codex 的交接说明
 type: note
 ---

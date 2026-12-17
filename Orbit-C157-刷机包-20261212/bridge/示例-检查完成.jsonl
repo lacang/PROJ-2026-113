@@ -1,0 +1,5 @@
+{"type":"thread.started","thread_id":"sample-three"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"type":"todo_list","id":"1","items":[{"text":"检查输入事件","completed":true},{"text":"回放本地样例","completed":true}]}}
+{"type":"item.completed","item":{"type":"agent_message","text":"示例任务已结束。可在首页长按卡片置顶，或在任务详情中查看完整事件。"}}
+{"type":"turn.completed","usage":{"input_tokens":324,"output_tokens":45}}

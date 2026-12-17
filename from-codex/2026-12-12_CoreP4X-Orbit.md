@@ -1,3 +1,9 @@
+---
+permalink: vault/09-projects/c157-验证落地/from-codex/2026-12-12-core-p4-x-orbit
+title: 2026-12-12_CoreP4X-Orbit
+type: note
+---
+
 # CoreP4X C157 · Orbit Wi-Fi 交接
 
 本次交付是独立的 [C157 工程](../C157/README.md)。C152 的固件、服务和配置保持原样。两种设备的芯片、屏幕与分区布局不同，不能混刷。

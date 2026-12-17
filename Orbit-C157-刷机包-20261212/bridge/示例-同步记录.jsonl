@@ -1,0 +1,3 @@
+{"type":"thread.started","thread_id":"sample-two"}
+{"type":"turn.started"}
+{"type":"turn.failed","error":{"message":"模拟同步超时"}}

@@ -1,0 +1,4 @@
+{"type":"thread.started","thread_id":"sample-one"}
+{"type":"turn.started"}
+{"type":"item.updated","item":{"type":"todo_list","id":"1","items":[{"text":"核对设备心跳","completed":true},{"text":"检查音频上行队列","completed":false}]}}
+{"type":"item.started","item":{"type":"command_execution","id":"2","status":"in_progress"}}
