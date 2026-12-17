@@ -12,7 +12,7 @@
 ## Codex 怎么干活
 
 1. clone（公开库，不需要 token）：
-   `git clone https://github.com/lacang/c152-handoff.git`
+   `git clone https://github.com/lacang/PROJ-2026-113.git`
 2. 读 `to-codex/` 里最新的任务指令（按文件名时间排序，最新的为准）
 3. 读 `C152/` 源码和 `交接/` 文档
 4. 你的产出写到 `from-codex/<日期>_<标题>.md`
